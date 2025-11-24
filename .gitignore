@@ -76,7 +76,7 @@ out/
 
 # Gatsby
 .cache/
-public
+
 
 # Storybook
 storybook-static/

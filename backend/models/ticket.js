@@ -28,12 +28,7 @@ class Ticket {
   // Create new ticket
   static async create(ticketData) {
     try {
-      const {
-        title,
-        description,
-        priority = "medium",
-        assignee = "unassigned",
-      } = ticketData;
+      const { title, description, priority, assignee } = ticketData;
 
       const result = await pool.query(
         "INSERT INTO tickets (title, description, priority, assignee) VALUES ($1, $2, $3, $4) RETURNING *",
